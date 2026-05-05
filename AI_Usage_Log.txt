@@ -1,0 +1,21 @@
+AI USAGE LOG, SCOREME ENGINEERING CAPSTONE
+
+In line with the assignment guidelines, AI assistance (ChatGPT, Gemini) was used only for limited support tasks such as:
+
+1. Understanding general concepts like NP-hardness, graph coloring and simulated annealing.
+2. Translating the provided Python instance generator into Java (InstanceGenerator.java).
+3. Creating basic Java boilerplate classes (Instance.java).
+4. Getting help on structuring the Python benchmarking script and using matplotlib for visualization.
+5. Minor formatting help in the report.md file.
+
+AI was NOT used for:
+* Constructing the NP-hardness proof and reduction logic
+* Designing the penalty function
+* Creating the algorithm and pseudocode
+* Proving approximation or feasibility bounds
+* Implementing the scheduling logic, constraint handling, or optimization
+* Writing the design journal or personal reflections
+
+All core algorithm design, constraint handling, and implementation were done independently.
+
+AI served only as a support tool, while all critical thinking, debugging, and final decisions were made manually.
